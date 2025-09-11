@@ -364,6 +364,19 @@
                 - Boost Brasil e Hispana - JCR-931
               </p>
             </div>
+            <div class="delivery-item">
+              <p class="text-left text-gray-600">
+                [Backend] [BFF] - Carrossel da Home - Identificação da
+                consultora iniciante - JCR-749
+              </p>
+            </div>
+            <div class="delivery-item">
+              <p class="text-left text-gray-600">
+                [AJUSTE - Relatórios] Boost frequência Brasil e Hispana -
+                Mudança na regra de frequência para Colômbia e Equador -
+                JCR-1022
+              </p>
+            </div>
           </div>
         </div>
         <div class="lg:col-span-3 bg-white rounded-xl shadow-lg p-6">
@@ -374,24 +387,11 @@
             <div class="delivery-item">
               <p class="text-left text-gray-600">
                 <strong
-                  >[Backend] [BFF] - Carrossel da Home - Identificação da
-                  consultora iniciante - JCR-749</strong
-                >
-                <br />
-                Status: Em desenvolvimento | Dev: Natasha | 66% concluída
-                (atraso) | Data prevista: 01/09 <br />
-                Motivo: Novos requisitos não previstos inicialmente foram
-                adicionados à história
-              </p>
-            </div>
-            <div class="delivery-item">
-              <p class="text-left text-gray-600">
-                <strong
                   >[WEB] Fluxo de onboarding do plano de crescimento -
                   JCR-866</strong
                 >
                 <br />
-                Status: Em desenvolvimento | Dev: Rhian | 18% concluída | Data
+                Status: Em desenvolvimento | Dev: Rhian | 70% concluída | Data
                 prevista: 10/09
               </p>
             </div>
@@ -399,8 +399,8 @@
               <p class="text-left text-gray-600">
                 <strong>[WEB] Redesenho do Card de Progressão - JCR-865</strong>
                 <br />
-                Status: Em desenvolvimento (pausada) | Dev: Natasha | 11%
-                concluída | Data prevista: 11/09 <br />
+                Status: Em desenvolvimento | Dev: Natasha | (Atraso) 18%
+                concluída | Data concluída | Data prevista: 11/09 <br />
                 Motivo: Pausada devido desenvolvimento da atividade JCR-749
               </p>
             </div>
@@ -410,8 +410,8 @@
                   >[BFF][API] Dados do calendário de ciclos - JCR-861</strong
                 >
                 <br />
-                Status: Em desenvolvimento | Dev: Maik | 12% concluída | Data
-                prevista: 12/09
+                Status: Em teste | Dev: Maik | 62% concluída | Data prevista:
+                12/09
               </p>
             </div>
             <div class="delivery-item">
@@ -421,7 +421,7 @@
                   JCR-829</strong
                 >
                 <br />
-                Status: Em desenvolvimento | Dev: Diogo | 25% concluída | Data
+                Status: Em desenvolvimento | Dev: Diogo | 81% concluída | Data
                 prevista: 18/09
               </p>
             </div>
@@ -433,8 +433,8 @@
                   dados) - JCR-761</strong
                 >
                 <br />
-                Status: Em desenvolvimento | Dev: Paulo | 60% concluída | Data
-                prevista: 19/09
+                Status: Em teste | Dev: Paulo | 80% concluída | Data prevista:
+                19/09
               </p>
             </div>
             <div class="delivery-item">
@@ -443,9 +443,8 @@
                   >[iOS] Redesenho do Carrossel de Progressão - JCR-870</strong
                 >
                 <br />
-                Status: Em desenvolvimento (pausada) | Dev: Rogério | 0%
-                concluída | Data prevista: 25/09 <br />
-                Motivo: Férias do desenvolvedor
+                Status: Em desenvolvimento | Dev: Rogério | 66% concluída | Data
+                prevista: 25/09
               </p>
             </div>
             <div class="delivery-item">
@@ -455,8 +454,8 @@
                   de Beleza - JCR-772</strong
                 >
                 <br />
-                Status: Em desenvolvimento | Dev: Leonardo | 53% concluída |
-                Data prevista: 17/10
+                Status: Em teste | Dev: Leonardo | 75% concluída | Data
+                prevista: 17/10
               </p>
             </div>
           </div>
@@ -477,12 +476,21 @@
             </div>
             <div class="delivery-item">
               <h3 class="font-bold text-yellow-800">
-                Referente ao Boost de Hispana, ontem o recebemos uma solicitação
+                Referente ao Boost de Hispana, 04/09 recebemos uma solicitação
                 do time de negócio com uma mudança no escopo sobre a
                 parametrização na frequência de Colômbia e Equador. Com isso,
                 teremos que criar uma nova tarefa para ajustar essa
                 parametrização. Com isso o desenvolvedor precisará de mais 2
-                dias para realizar esta alteração.
+                dias para realizar esta alteração.Nova mudança em escopo: de
+                acordo com e-mail formalizado em 09/09, por Marília Sargaço,
+                (steakholder), tivemos uma nova mudança no escopo: Desabilitar o
+                boost da Colômbia para que as consultoras Plata não virem Oro.
+                De acordo com o time de negócio, assa mudança está acontecendo
+                pois o país fechou o primeiro período do ano com um mix Oro+
+                acima do previsto e menos CBs caindo de nível. Dessa forma, o
+                shape já está mais elevado nos níveis superiores e existe um
+                risco de descalibrar a comissão média do país.Bronce para Plata
+                - mantem / Plata para Oro - não / Oro para Zafiro - mantem
               </h3>
             </div>
           </div>
@@ -499,13 +507,6 @@
                 atividades que estão em desenvolvimento. Estamos aguardando a
                 data que o time do DS irá liberar os componentes e informações
                 para medir o tamanho do impacto.
-              </h3>
-            </div>
-            <div class="delivery-item">
-              <h3 class="font-bold text-red-800">
-                Desenvolvedor web perdeu o acesso ao google sem aviso, gerando
-                impacto no desenvolvimento de algumas tarefas até o acesso ser
-                novamente liberado.
               </h3>
             </div>
           </div>
@@ -532,7 +533,7 @@
         },
       };
 
-      const taskDistributionData = [17, 6, 10, 7, 1, 13];
+      const taskDistributionData = [18, 6, 9, 3, 4, 15];
       const taskDistributionLabels = [
         "Backlog",
         "Refinamento",
